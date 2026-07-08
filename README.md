@@ -89,3 +89,4 @@ scripts\run_simulator.bat
 ```
 
 详细配置见：`README_SIMULATOR.md`。
+"# modbus-data-collector"  
