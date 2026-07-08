@@ -3,7 +3,6 @@
 一个 Python + PySide6 + pymodbus 编写的 Modbus TCP 设备数据采集桌面工具。
 
 ## 已实现的免费功能
-![Uploading b8f201c2b03a87566a4e66a98d64dc71.png…]()
 
 - 多设备配置：IP、端口、Slave ID、超时、采集频率、启用/停用。
 - 多采集点配置：读取功能码、起始地址、数量、数据类型、字节序、字序、倍率、偏移、单位。
