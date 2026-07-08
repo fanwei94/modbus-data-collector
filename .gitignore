@@ -1,0 +1,29 @@
+# Python缓存
+__pycache__/
+*.py[cod]
+
+# Python虚拟环境
+.venv/
+venv/
+
+# IDE配置
+.vscode/
+.idea/
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 日志
+*.log
+
+# Python打包文件
+build/
+dist/
+
+# 临时文件
+*.tmp
+
+# Windows文件
+Thumbs.db

@@ -439,8 +439,8 @@ class MainWindow(QMainWindow):
         self.help_text = QTextEdit(); self.help_text.setReadOnly(True)
         layout.addWidget(self.help_text, 1)
         btns = QHBoxLayout()
-        contact = QPushButton("修改联系方式"); contact.setObjectName("PrimaryButton"); contact.clicked.connect(self.edit_contact)
-        btns.addStretch(); btns.addWidget(contact)
+        # contact = QPushButton("修改联系方式"); contact.setObjectName("PrimaryButton"); contact.clicked.connect(self.edit_contact)
+        # btns.addStretch(); btns.addWidget(contact)
         layout.addLayout(btns)
         return w
 
@@ -466,7 +466,7 @@ class MainWindow(QMainWindow):
 <li>多设备并发采集、断线重连、缓存补传、权限管理、报表看板、安装包授权。</li>
 </ul>
 <p>基础功能使用问题、现场小修改可以联系交流；复杂对接和项目化需求可按实际情况定制开发。</p>
-<p><b>微信：</b>{wechat}<br><b>邮箱：</b>{email}</p>
+<p><b>微信：</b>kali_94<br><b>邮箱：</b>fw928723009@qq.com</p>
 <p style='color:#93c5fd'>提示：现场写值有风险，使用前请和设备/PLC工程师确认地址、功能码和联锁逻辑。</p>
 """
         self.help_text.setHtml(text)
